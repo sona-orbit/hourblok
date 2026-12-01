@@ -181,3 +181,6 @@ figure.dark{background:#000;padding:8px 20px 18px;margin-top:1.4rem}
  .doc{padding-inline:16px}.cta{grid-template-columns:1fr}.row5{grid-template-columns:repeat(3,1fr)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.mine{padding:clamp(56px,8vw,104px) 0}.four{list-style:none;padding:0;margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3.2%}.four img{width:100%;border-radius:15%}
+@media(max-width:720px){.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
