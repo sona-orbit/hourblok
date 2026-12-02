@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sona-orbit.github.io/hourblok/sitemap.xml
+Sitemap: https://sonaorbit.app/hourblok/sitemap.xml
