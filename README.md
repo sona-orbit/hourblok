@@ -2,7 +2,7 @@
 
 Hourblok turns a charging iPhone into a desk clock made of big plain blocks of color. Put a widget in each StandBy slot, or open the clock full screen in the app.
 
-[Website](https://sonaorbit.app/hourblok/) · [How to use](https://sonaorbit.app/hourblok/guide/) · [How to put a custom clock in StandBy](https://sonaorbit.app/hourblok/blog/custom-standby-clock-iphone/)
+[Website](https://sona-orbit.github.io/hourblok/) · [How to use](https://sona-orbit.github.io/hourblok/guide/) · [How to put a custom clock in StandBy](https://sona-orbit.github.io/hourblok/blog/custom-standby-clock-iphone/)
 
 ## Features
 
@@ -15,6 +15,6 @@ Hourblok turns a charging iPhone into a desk clock made of big plain blocks of c
 
 ## About this repository
 
-- Source of the Hourblok website, live at https://sonaorbit.app/hourblok/
+- Source of the Hourblok website, live at https://sona-orbit.github.io/hourblok/
 - Home, guide, article, support and privacy pages in ten languages, plain static HTML and CSS.
 - Made by Sona Orbit. Issues and pull requests are closed; please use "Report a problem" in the app's settings.

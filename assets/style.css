@@ -186,3 +186,9 @@ figure.dark{background:#000;padding:8px 20px 18px;margin-top:1.4rem}
 @media(max-width:720px){.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 .badge{display:inline-block;line-height:0}.badge img{height:48px;width:auto}.badge:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .cta .badge{margin-right:1.1rem;vertical-align:middle}.hero .badge{align-self:start}
+.vid{background:#1C1917;color:#F1E7D8;padding:4px 0 clamp(36px,5vw,64px)}
+.vid figure{margin:0}.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#141210}
+.vid figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:.9375rem;color:#b5aca2}
+.vid .act{display:inline-flex;align-items:center;gap:16px;flex-wrap:wrap}.vid .act a{color:#F1E7D8}
+.vid .snd{font:inherit;font-size:.875rem;font-weight:700;padding:.45rem 1rem;border:0;background:#E4502E;color:#1C1917;cursor:pointer}
+.vid .snd:focus-visible,.vid .act a:focus-visible{outline:2px solid #F1E7D8;outline-offset:3px}
