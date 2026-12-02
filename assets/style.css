@@ -184,3 +184,5 @@ figure.dark{background:#000;padding:8px 20px 18px;margin-top:1.4rem}
 
 .mine{padding:clamp(56px,8vw,104px) 0}.four{list-style:none;padding:0;margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3.2%}.four img{width:100%;border-radius:15%}
 @media(max-width:720px){.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+.badge{display:inline-block;line-height:0}.badge img{height:48px;width:auto}.badge:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.cta .badge{margin-right:1.1rem;vertical-align:middle}.hero .badge{align-self:start}
