@@ -23,13 +23,8 @@ a{color:var(--link);text-underline-offset:.2em}
 .top{display:flex;align-items:center;gap:.4rem 1.5rem;padding:10px 24px;background:var(--page);position:relative;z-index:5}
 .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.125rem;color:inherit;text-decoration:none;margin-inline-end:auto}
 .top nav{display:flex;gap:1.25rem}
-.top nav a,.langs summary{color:inherit;text-decoration:none;font-size:.9375rem;padding:.55rem 0;white-space:nowrap}
+.top nav a{color:inherit;text-decoration:none;font-size:.9375rem;padding:.55rem 0;white-space:nowrap}
 .top nav a:hover,.top nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:.35em}
-.langs{position:relative}.langs summary{cursor:pointer;list-style:none;border:2px solid currentColor;padding:.2rem .7rem}
-.langs summary::-webkit-details-marker{display:none}
-.langs ul{position:absolute;right:0;top:calc(100% + 6px);background:var(--ink);list-style:none;margin:0;padding:.5rem 0;min-width:12rem}
-.langs li a{display:block;padding:.5rem 1rem;color:var(--page);text-decoration:none;font-size:.9375rem}
-.langs li a:hover,.langs li a[aria-current]{background:var(--red);color:var(--char)}
 
 .phone{position:relative;background:#000;border:10px solid #2c2826;outline:2px solid #4a433d;outline-offset:-2px;border-radius:clamp(26px,5vw,56px);overflow:hidden}
 .phone>img{width:100%;aspect-ratio:932/430;touch-action:pan-y;user-select:none}
@@ -80,8 +75,7 @@ figure.dark{background:#000;padding:8px 20px 18px;margin-top:1.4rem}
 .top{padding:20px clamp(16px,4.5vw,64px);gap:.4rem clamp(14px,2vw,28px)}
 .brand img{width:40px;height:40px;border-radius:22.37%}
 .brand span{font-size:1.25rem;letter-spacing:-.01em}
-.top nav a,.langs summary{opacity:.78}.top nav a:hover,.top nav a[aria-current],.langs summary:hover{opacity:1}
-.langs summary{border:0;padding:.55rem 0}
+.top nav a{opacity:.78}.top nav a:hover,.top nav a[aria-current]{opacity:1}
 .pill{border:1.5px solid currentColor;border-radius:999px;padding:.5rem 1.15rem;font-weight:700;font-size:.9375rem;color:inherit;text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s}
 .pill:hover{background:var(--ink);color:var(--page)}
 .pill .sm{display:none}
@@ -203,3 +197,8 @@ body.home{--page:#0B0A09;--ink:#F5EFE6;--soft:#D4CBBF;--dim:#958C82;--line:#2622
  .head p{font-size:1rem}.legal{text-align:start}.legal nav{justify-content:flex-start}
  .get2 .badge img{height:52px}
 }
+/* 語言切換：頁尾最下面一行 */
+.flangs{max-width:1440px;margin:0 auto;padding:18px clamp(16px,4.5vw,64px) 32px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;font-size:.875rem}
+.flangs a{color:var(--dim);text-decoration:none;padding:.3rem 0}.flangs a:hover{color:var(--ink)}
+.flangs a[aria-current]{color:var(--ink);font-weight:700}
+.fin{padding-bottom:28px}
